@@ -15,27 +15,20 @@ cd Chatbot
 
 ---
 
-### 2. **Setup and Run Flask Backend**
+### 2. **Go to Folder location and create env variable**
 
-Navigate to the backend folder:
+Navigate to the Chatbot folder:
 
 ```bash
-cd backend
 python3 -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
 
-# Install dependencies (update requirements.txt as needed)
-pip install -r requirements.txt
 
-# Run the Flask server
-python app.py
-```
 
-By default, the backend runs on [http://localhost:5000](http://localhost:5000).
 
 ---
 
-### 3. **Setup and Run React Frontend**
+### 3. **Run  React Chatbot**
 
 In a new terminal window:
 
