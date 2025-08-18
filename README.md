@@ -1,6 +1,6 @@
-# Chatbot Project (React + Flask API)
+# Chatbot Project (React)
 
-This project is a full-stack chatbot application with a **React frontend** and a **Flask backend (Google API 1.5)**.
+This project is a full-stack chatbot application with a **React(Google API 1.5)**.
 
 ---
 
